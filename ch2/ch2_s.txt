@@ -1,0 +1,5 @@
+In Chapter 2, Heterogeneous Data Parallel Computing, we learned to write a
+simple CUDA C++ program that launches a one-dimensional grid of threads by
+calling a kernel function to operate on elements of one-dimensional arrays. A
+kernel specifies the statements that are executed by each individual thread in the
+grid.
